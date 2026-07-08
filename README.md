@@ -23,6 +23,3 @@ To develop a comprehensive credit card weekly dashboard that provides real-time 
 * **Top Regions:** Texas, New York, and California are the top 3 states, contributing to **68%** of the total revenue.
 * **Risk Metric:** The overall delinquency rate (customers defaulting on payments) stands at **6.06%**.
 * **Customer Acquisition:** The 30-day activation rate for newly issued credit cards is highly positive at **57%**.
-
-## Getting Started
-
